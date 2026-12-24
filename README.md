@@ -2,7 +2,7 @@
 
 # Koeru
 
-Kontrol musik dengan suara, untuk Android dan Windows. Ucapkan "play", "skip", "forward", atau cari lagu dengan menyebut judulnya. Bisa juga dalam bahasa Indonesia: "putar", "jeda", "berikutnya". Bekerja dengan Spotify, YouTube Music, YouTube, dan pemutar lain yang punya tombol media.
+Kontrol musik dengan suara, untuk Android dan Windows. Ucapkan "play", "skip", "forward", atau cari lagu dengan menyebut judulnya. Bilang "add to queue" lalu judulnya untuk memasukkan lagu ke antrean. Bisa juga dalam bahasa Indonesia: "putar", "jeda", "berikutnya". Bekerja dengan Spotify, YouTube Music, YouTube, dan pemutar lain yang punya tombol media.
 
 **[Unduh versi terbaru](https://github.com/Rolzzzzzz/koeru/releases/latest)**
 
@@ -30,9 +30,13 @@ Kalau ada versi baru, muncul tombol **Perbarui** di aplikasinya. Profil suara da
 
 ## Privasi
 
-- Suaramu diproses di perangkatmu sendiri dan tidak dikirim ke mana pun.
-- Internet dipakai untuk mengecek versi baru di halaman ini, dan untuk pencarian lagu kalau kamu menyalakannya. Yang dikirim hanya teks judul lagunya.
-- Tidak ada akun, iklan, atau pelacak.
+Penjelasan ini juga muncul saat Koeru pertama kali dibuka. Koeru tidak menyalakan mikrofon sebelum kamu menyetujuinya.
+
+- **Suaramu tidak keluar dari perangkatmu.** Perintah dan judul lagu dikenali di sana. Yang tersimpan hanya rekaman yang kamu buat sendiri untuk melatih profil atau membetulkan perintah, dan di HP juga saat mode diagnosa kamu nyalakan.
+- **Yang dicatat** hanya di perangkatmu: profil suara, pengaturan, favorit, playlist, judul lagu yang kamu dengar, catatan galat, dan di HP juga riwayat perintah. Catatan lagu bisa dimatikan dan dihapus.
+- **Internet dipakai untuk** mengecek versi baru di halaman ini sekali sehari (bisa dimatikan), mengunduh pembaruan atau pengenal judul kalau kamu memintanya, dan mencari lagu. Yang dikirim saat mencari hanya teks judulnya. Seperti saat membuka situs biasa, layanan itu melihat alamat internetmu.
+- **Janji pembuat Koeru:** tidak ada akun, iklan, atau pelacak. Data kamu tidak dikumpulkan, dijual, atau disalahgunakan, dan pembuat Koeru tidak bisa melihatnya. Laporan masalah hanya sampai kalau kamu sendiri yang membagikannya.
+- **Yang perlu kamu jaga:** rekam suara orang lain hanya kalau orangnya setuju. Kunci suara membantu mengabaikan suara orang lain, tapi bukan pengaman.
 
 Pencarian lagu memakai layanan API YouTube. Dengan menyalakannya kamu setuju pada [Ketentuan Layanan YouTube](https://www.youtube.com/t/terms), dan [Kebijakan Privasi Google](https://policies.google.com/privacy) berlaku. Koeru adalah proyek pribadi, tidak terhubung dengan Spotify, YouTube, atau Google.
 
